@@ -101,7 +101,7 @@
     <SortPaging visible="true" defaultSortValue="data.nazev"/>
     <CustomSearch enabled="false" visible="true" /> <!--pokročilé vyhledávání-->
     <ManufacturerSelect type="cbx" selectAllText="" selectAllText_en="" /> <!--určuje typ ovládacího prvku pro filtrování dle výrobců. možnosti: cbx=checkboxy (default), ddb=dropdownlist -->
-    <Signpost enabled="false" /> <!--rozcestník ... nebude-li povolen, chová se seznam pro každou úroveň stromu jako by byla poslední (tedy včetně ovládacích prvků)-->
+    <Signpost enabled="true" /> <!--rozcestník ... nebude-li povolen, chová se seznam pro každou úroveň stromu jako by byla poslední (tedy včetně ovládacích prvků)-->
     <ProductListTypeEnabled catalog="enabled" picture="disabled" table="disabled" />
   </ProductListControlsSettings>
 
